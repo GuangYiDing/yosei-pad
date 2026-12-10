@@ -1,0 +1,13 @@
+# Gradle & Kotlin build caches
+.gradle/
+.kotlin/
+build/
+app/build/
+local.properties
+
+# IDE & OS
+.idea/
+*.iml
+.DS_Store
+*.hprof
+*.log
