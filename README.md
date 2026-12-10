@@ -5,6 +5,10 @@
 <h1 align="center">Yosei Pad (Android Tablet)</h1>
 
 <p align="center">
+  <b>简体中文</b> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   在 Android 平板上还原原生 iOS / iPadOS <b>Yosei</b> 远程 Mac 工作空间体验，完整协议级兼容 macOS <code>Yosei.app</code> (v0.9.29)。
 </p>
 
