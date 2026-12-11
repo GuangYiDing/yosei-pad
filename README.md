@@ -178,3 +178,10 @@ gradle :app:assembleRelease
 - `tsnet-android/` — Go `tailscale.com/tsnet` c-shared 桥接与 JNI 胶水层
 
 完整工程规范与强制不变量见 [AGENTS.md](AGENTS.md)。
+
+---
+
+## 致谢与社区
+
+- **Yosei 原作**：感谢 [Yosei.app](https://yosei.app) 作者 Tomas Truben 创造了如此出色的 macOS 虚拟工作空间体验，推荐 iOS / iPadOS 用户购买官方正版支持原作者。
+- **社区交流**：欢迎在 [LINUX DO](https://linux.do) 社区与大家一起交流反馈与使用体验。
